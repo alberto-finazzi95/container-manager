@@ -42,5 +42,5 @@ The Python Dockerfile at `docker/python314.Dockerfile` uses the `REQUIREMENTS_FI
 
 - Name: `ai-decisional-tree-container`
 - Dockerfile: `docker/python314.Dockerfile`
-- Dependencies: `requirements-lock.txt` from `alberto-finazzi95/AI-Decisional-Tree` at commit `9b30045e205bd03b52b87676a411f8df787534bb`
+- Dependencies: `requirements-lock.txt` from the `feature/pipeline-development` branch of `alberto-finazzi95/AI-Decisional-Tree`
 - Registry: `ghcr.io/<owner>/ai-decisional-tree-container`
