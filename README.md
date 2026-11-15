@@ -36,7 +36,7 @@ include:
 Checking out dependencies is optional. If `requirements_repository` is not specified, the workflow skips the additional checkout and the Dockerfile uses `requirements.txt` from the repository's build context. If the checkout is configured, `requirements_file` must specify the downloaded file's path relative to the build context.
 To make dependencies reproducible, set `requirements_ref` to the SHA of a commit that pins exact package versions (`==`), rather than a moving branch such as `main`.
 
-The Python Dockerfile at `docker/python314.Dockerfile` uses the `REQUIREMENTS_FILE` argument to select the file to install; the default is `requirements.txt`. It installs binary packages only, runs the container as a non-root user, and includes Python and its dependencies but not the application code. For an image that does not use Python requirements, use or add an appropriate Dockerfile and configure the corresponding matrix parameters.
+The Python Dockerfile at `docker/python314.Dockerfile` uses the `REQUIREMENTS_FILE` argument to select the file to install; the default is `requirements.txt`. It includes GPG (GNU Privacy Guard), installs binary Python packages only, runs the container as a non-root user, and includes Python and its dependencies but not the application code. For an image that does not use Python requirements, use or add an appropriate Dockerfile and configure the corresponding matrix parameters.
 
 ## Current image
 
