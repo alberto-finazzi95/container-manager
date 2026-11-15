@@ -32,7 +32,7 @@ COPY --chown=10001:10001 ${REQUIREMENTS_FILE} ./requirements.txt
 # Install Sonar Scanner CLI and remove downloaded archives and apt metadata
 # to keep the image smaller.
 RUN apt-get update && \
-    apt-get install -y --no-install-recommends curl gpg unzip && \
+    apt-get install -y --no-install-recommends curl dirmngr gpg unzip && \
     curl --proto "=https" --fail --location --silent --show-error \
         --output sonar-scanner.zip \
         https://binaries.sonarsource.com/Distribution/sonar-scanner-cli/sonar-scanner-cli-6.2.1.4610-linux-x64.zip && \
